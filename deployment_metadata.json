@@ -1,7 +1,7 @@
 {
   "schema": "claude-quant.deployment_metadata/1",
-  "dashboard_generated_at": "2026-12-01 14:54:58",
-  "index_sha256": "6cfa30a3b727076592cb56b712aa18b162e2cdc93dceb868e39b2d214ba498aa",
-  "index_bytes": 900527,
-  "deployed_at": "2026-12-01T14:55:14"
+  "dashboard_generated_at": "2026-12-01 22:34:13",
+  "index_sha256": "60a3ad120a8936cb1168b5d3d3435ca538ff524cac4b12b5ae146ba52776a21e",
+  "index_bytes": 907727,
+  "deployed_at": "2026-12-01T22:34:54"
 }
