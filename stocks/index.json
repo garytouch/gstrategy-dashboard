@@ -1,6 +1,6 @@
 {
   "schema": "claude-quant.stock-pages-index.v1",
-  "generated_at": "2026-12-04T06:49:52.216776+00:00",
+  "generated_at": "2026-12-04T14:23:58.736496+00:00",
   "stocks": [
     {
       "symbol": "1232",
@@ -129,6 +129,14 @@
       "market": "etf",
       "provisional": false,
       "url": "stocks/GLD.html"
+    },
+    {
+      "symbol": "00635U.TW",
+      "name": "00635U.TW",
+      "name_en": "",
+      "market": "etf",
+      "provisional": false,
+      "url": "stocks/00635U.TW.html"
     },
     {
       "symbol": "0056.TW",
