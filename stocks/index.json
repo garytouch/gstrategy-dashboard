@@ -1,6 +1,6 @@
 {
   "schema": "claude-quant.stock-pages-index.v1",
-  "generated_at": "2026-12-14T06:49:06.441639+00:00",
+  "generated_at": "2026-12-14T14:29:55.629610+00:00",
   "stocks": [
     {
       "symbol": "1232",
@@ -9,6 +9,38 @@
       "market": "tw",
       "provisional": false,
       "url": "stocks/1232.html"
+    },
+    {
+      "symbol": "8415",
+      "name": "8415",
+      "name_en": "",
+      "market": "tw",
+      "provisional": false,
+      "url": "stocks/8415.html"
+    },
+    {
+      "symbol": "1216",
+      "name": "1216",
+      "name_en": "",
+      "market": "tw",
+      "provisional": false,
+      "url": "stocks/1216.html"
+    },
+    {
+      "symbol": "2412",
+      "name": "2412",
+      "name_en": "",
+      "market": "tw",
+      "provisional": false,
+      "url": "stocks/2412.html"
+    },
+    {
+      "symbol": "9931",
+      "name": "9931",
+      "name_en": "",
+      "market": "tw",
+      "provisional": false,
+      "url": "stocks/9931.html"
     },
     {
       "symbol": "2221",
@@ -41,14 +73,6 @@
       "market": "tw",
       "provisional": false,
       "url": "stocks/6221.html"
-    },
-    {
-      "symbol": "8415",
-      "name": "8415",
-      "name_en": "",
-      "market": "tw",
-      "provisional": false,
-      "url": "stocks/8415.html"
     },
     {
       "symbol": "CSCO",
