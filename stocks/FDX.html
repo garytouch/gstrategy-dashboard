@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow, noarchive">
-    <title>FDX FDX - Claude Dashboard</title>
+    <meta name="last-price-date" content="2026-12-24">
+    <title>FDX FedEx Corporation - Claude Dashboard</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
 </head>
@@ -21,15 +22,16 @@
                     <span class="text-xs bg-gray-200 px-2 py-1 rounded">美股</span>
                     
                     <h1 class="text-3xl font-bold mt-2">FDX</h1>
-                    <p class="text-gray-600 text-xl">FDX</p>
+                    <p class="text-gray-600 text-xl">FedEx Corporation</p>
                     
-                    <p class="text-sm text-gray-500 mt-1"> · </p>
+                    <p class="text-sm text-gray-500 mt-1">Industrials · Integrated Freight & Logistics</p>
                 </div>
                 <div class="text-right">
-                    <p class="text-3xl font-bold">-</p>
-                    <p class="text-gray-500 text-xl">-</p>
+                    <p class="text-3xl font-bold">$311.50</p>
+                    <p class="text-green-500 text-xl">+2.06 (+0.67%)</p>
                 </div>
             </div>
+            <p id="price-note" class="text-gray-500 text-sm mt-3">價格日期 2026-12-24</p>
         </div>
 
         <!-- 價格走勢圖 -->
@@ -44,35 +46,35 @@
             <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">市值</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">72.95B</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">本益比 (P/E)</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">16.79</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">每股盈餘 (EPS)</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">$18.55</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">殖利率</p>
-                    <p class="text-lg font-semibold">0.00%</p>
+                    <p class="text-lg font-semibold">1.57%</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">52週最高</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">$332.00</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">52週最低</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">$279.23</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">成交量</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">306.1K</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">平均成交量</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">1.34M</p>
                 </div>
             </div>
         </div>
@@ -81,26 +83,26 @@
         <div class="bg-white rounded-lg shadow mb-6">
             <h2 class="text-xl font-semibold p-6 pb-2">最新新聞</h2>
             <div class="divide-y">
-                <p class="text-gray-500 p-4">暫無新聞</p>
+                <p class="text-gray-500 p-4">新聞取得失敗</p>
             </div>
         </div>
 
         <!-- 公司簡介 -->
         <div class="bg-white rounded-lg shadow p-6 mb-6">
             <h2 class="text-xl font-semibold mb-4">公司簡介</h2>
-            <p class="text-gray-700 text-sm leading-relaxed">暫無簡介</p>
-            
+            <p class="text-gray-700 text-sm leading-relaxed">FedEx Corporation, together with its subsidiaries, provides transportation, e-commerce, and business services in the United States and internationally. The company operates through two segments, Express U.S. Domestic and Express International. It provides e-commerce and digital solutions; dataworks; printing and shipping management, including digital printing, professional finishing, document creation, design solutions, direct mail, signs and graphics, custom-branded boxes, copying, computer ren</p>
+            <a href="https://www.fedex.com" target="_blank" class="text-blue-500 hover:underline text-sm mt-2 inline-block">官方網站 →</a>
         </div>
 
         <!-- 更新時間 -->
-        <p class="text-center text-gray-400 text-sm">更新時間: 2026-12-26 14:21</p>
+        <p class="text-center text-gray-400 text-sm">更新時間: 2026-12-26 22:21</p>
 
     </div>
 
     <script>
         var trace = {
-            x: [],
-            y: [],
+            x: ['2026-10-01', '2026-10-02', '2026-10-05', '2026-10-06', '2026-10-07', '2026-10-08', '2026-10-09', '2026-10-12', '2026-10-13', '2026-10-14', '2026-10-15', '2026-10-16', '2026-10-19', '2026-10-20', '2026-10-21', '2026-10-22', '2026-10-23', '2026-10-26', '2026-10-27', '2026-10-28', '2026-10-29', '2026-10-30', '2026-11-02', '2026-11-03', '2026-11-04', '2026-11-05', '2026-11-06', '2026-11-09', '2026-11-10', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-16', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-23', '2026-11-24', '2026-11-25', '2026-11-27', '2026-11-30', '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24'],
+            y: [287.07, 290.36, 289.13, 289.03, 289.04, 291.73, 291.71, 292.23, 290.59, 291.28, 295.54, 293.55, 293.78, 298.76, 298.23, 303.92, 298.72, 300.58, 307.1, 304.58, 307.82, 313.28, 318.25, 318.02, 329.4, 316.8, 308.14, 318.84, 319.48, 322.63, 319.3, 324.14, 327.65, 319.94, 318.31, 314.64, 303.99, 310.67, 308.29, 308.87, 311.6, 316.04, 322.5, 323.99, 324.91, 324.28, 309.15, 308.09, 307.16, 300.02, 297.66, 294.15, 289.7, 292.2, 299.65, 301.16, 303.07, 305.6, 309.44, 311.5],
             type: 'scatter',
             mode: 'lines',
             fill: 'tozeroy',

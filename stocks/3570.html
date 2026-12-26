@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow, noarchive">
-    <title>3570 3570 - Claude Dashboard</title>
+    <meta name="last-price-date" content="2026-12-24">
+    <title>3570 大塚 - Claude Dashboard</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
 </head>
@@ -21,15 +22,16 @@
                     <span class="text-xs bg-gray-200 px-2 py-1 rounded">台股</span>
                     
                     <h1 class="text-3xl font-bold mt-2">3570</h1>
-                    <p class="text-gray-600 text-xl">3570</p>
-                    
-                    <p class="text-sm text-gray-500 mt-1"> · </p>
+                    <p class="text-gray-600 text-xl">大塚</p>
+                    <p class="text-sm text-gray-500">Otsuka Information Technology Corp.</p>
+                    <p class="text-sm text-gray-500 mt-1">Technology · Software - Application</p>
                 </div>
                 <div class="text-right">
-                    <p class="text-3xl font-bold">-</p>
-                    <p class="text-gray-500 text-xl">-</p>
+                    <p class="text-3xl font-bold">$185.50</p>
+                    <p class="text-red-500 text-xl">-3.50 (-1.85%)</p>
                 </div>
             </div>
+            <p id="price-note" class="text-gray-500 text-sm mt-3">價格日期 2026-12-24</p>
         </div>
 
         <!-- 價格走勢圖 -->
@@ -44,35 +46,35 @@
             <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">市值</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">3.17B</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">本益比 (P/E)</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">12.09</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">每股盈餘 (EPS)</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">$15.34</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">殖利率</p>
-                    <p class="text-lg font-semibold">0.00%</p>
+                    <p class="text-lg font-semibold">5.23%</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">52週最高</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">$224.00</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">52週最低</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">$148.00</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">成交量</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">128.8K</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">平均成交量</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">201.2K</p>
                 </div>
             </div>
         </div>
@@ -81,26 +83,26 @@
         <div class="bg-white rounded-lg shadow mb-6">
             <h2 class="text-xl font-semibold p-6 pb-2">最新新聞</h2>
             <div class="divide-y">
-                <p class="text-gray-500 p-4">暫無新聞</p>
+                <p class="text-gray-500 p-4">新聞取得失敗</p>
             </div>
         </div>
 
         <!-- 公司簡介 -->
         <div class="bg-white rounded-lg shadow p-6 mb-6">
             <h2 class="text-xl font-semibold mb-4">公司簡介</h2>
-            <p class="text-gray-700 text-sm leading-relaxed">暫無簡介</p>
-            
+            <p class="text-gray-700 text-sm leading-relaxed">Otsuka Information Technology Corp., together with its subsidiaries, engages in the design, import, export, sale, and repair of computer hardware, software systems, computers, networks, and their peripherals in Taiwan and China. It provides CAD drawing software, diversified and software integration solutions, and consulting services. The company offers its products under the Autodesk, PTC, SIEMENS, CIMTOPS, Graphisoft, SIEMENS EDA, SIEMENS Altair, Adobe, Bentley, Microsoft, iSEEK, GoPatrol, Wing</p>
+            <a href="https://www.oitc.com.tw" target="_blank" class="text-blue-500 hover:underline text-sm mt-2 inline-block">官方網站 →</a>
         </div>
 
         <!-- 更新時間 -->
-        <p class="text-center text-gray-400 text-sm">更新時間: 2026-12-26 14:22</p>
+        <p class="text-center text-gray-400 text-sm">更新時間: 2026-12-26 22:21</p>
 
     </div>
 
     <script>
         var trace = {
-            x: [],
-            y: [],
+            x: ['2026-09-30', '2026-10-01', '2026-10-02', '2026-10-05', '2026-10-06', '2026-10-07', '2026-10-08', '2026-10-12', '2026-10-13', '2026-10-14', '2026-10-15', '2026-10-16', '2026-10-19', '2026-10-20', '2026-10-21', '2026-10-22', '2026-10-23', '2026-10-27', '2026-10-28', '2026-10-29', '2026-10-30', '2026-11-02', '2026-11-03', '2026-11-04', '2026-11-05', '2026-11-06', '2026-11-09', '2026-11-10', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-16', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-23', '2026-11-24', '2026-11-25', '2026-11-26', '2026-11-27', '2026-11-30', '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24'],
+            y: [167.0, 170.5, 170.0, 169.5, 168.5, 169.5, 170.5, 166.5, 166.5, 166.0, 165.5, 166.0, 165.0, 164.0, 166.0, 164.5, 164.5, 163.0, 164.0, 164.0, 164.0, 163.0, 162.0, 162.0, 159.0, 154.5, 160.0, 161.5, 169.5, 186.0, 204.5, 196.0, 176.5, 176.5, 160.0, 162.5, 160.0, 163.0, 160.0, 162.5, 159.0, 164.0, 171.0, 171.0, 179.5, 182.0, 171.5, 172.0, 172.5, 174.5, 175.5, 176.0, 181.0, 179.0, 187.5, 186.5, 189.0, 193.0, 189.0, 185.5],
             type: 'scatter',
             mode: 'lines',
             fill: 'tozeroy',

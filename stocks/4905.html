@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow, noarchive">
-    <title>4905 4905 - Claude Dashboard</title>
+    <meta name="last-price-date" content="2026-12-24">
+    <title>4905 台聯電 - Claude Dashboard</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
 </head>
@@ -21,15 +22,16 @@
                     <span class="text-xs bg-gray-200 px-2 py-1 rounded">台股</span>
                     
                     <h1 class="text-3xl font-bold mt-2">4905</h1>
-                    <p class="text-gray-600 text-xl">4905</p>
-                    
-                    <p class="text-sm text-gray-500 mt-1"> · </p>
+                    <p class="text-gray-600 text-xl">台聯電</p>
+                    <p class="text-sm text-gray-500">Tainet Communication System Corp.</p>
+                    <p class="text-sm text-gray-500 mt-1">Technology · Communication Equipment</p>
                 </div>
                 <div class="text-right">
-                    <p class="text-3xl font-bold">-</p>
-                    <p class="text-gray-500 text-xl">-</p>
+                    <p class="text-3xl font-bold">$76.60</p>
+                    <p class="text-red-500 text-xl">-0.20 (-0.26%)</p>
                 </div>
             </div>
+            <p id="price-note" class="text-gray-500 text-sm mt-3">價格日期 2026-12-24</p>
         </div>
 
         <!-- 價格走勢圖 -->
@@ -44,35 +46,35 @@
             <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">市值</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">2.24B</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">本益比 (P/E)</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">6.21</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">每股盈餘 (EPS)</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">$12.34</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">殖利率</p>
-                    <p class="text-lg font-semibold">0.00%</p>
+                    <p class="text-lg font-semibold">1.96%</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">52週最高</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">$101.50</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">52週最低</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">$70.70</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">成交量</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">3.0K</p>
                 </div>
                 <div class="p-3 bg-gray-50 rounded">
                     <p class="text-xs text-gray-500">平均成交量</p>
-                    <p class="text-lg font-semibold">-</p>
+                    <p class="text-lg font-semibold">46.7K</p>
                 </div>
             </div>
         </div>
@@ -81,26 +83,26 @@
         <div class="bg-white rounded-lg shadow mb-6">
             <h2 class="text-xl font-semibold p-6 pb-2">最新新聞</h2>
             <div class="divide-y">
-                <p class="text-gray-500 p-4">暫無新聞</p>
+                <p class="text-gray-500 p-4">新聞取得失敗</p>
             </div>
         </div>
 
         <!-- 公司簡介 -->
         <div class="bg-white rounded-lg shadow p-6 mb-6">
             <h2 class="text-xl font-semibold mb-4">公司簡介</h2>
-            <p class="text-gray-700 text-sm leading-relaxed">暫無簡介</p>
-            
+            <p class="text-gray-700 text-sm leading-relaxed">Tainet Communication System Corp. provides carrier class access equipment to telecommunication companies, service operators, and business users worldwide. The company offers Ethernet access devices, fiber optics, VoIP gateway products, xDSL and analog modems, LTE routers, PON, and optical transceivers. It also provides wireless access and data communication; voice services in complex network environments and VoIP gateway communication; xDSL Ethernet, multi service extension, and railway solution</p>
+            <a href="https://www.tainet.net" target="_blank" class="text-blue-500 hover:underline text-sm mt-2 inline-block">官方網站 →</a>
         </div>
 
         <!-- 更新時間 -->
-        <p class="text-center text-gray-400 text-sm">更新時間: 2026-12-26 14:22</p>
+        <p class="text-center text-gray-400 text-sm">更新時間: 2026-12-26 22:21</p>
 
     </div>
 
     <script>
         var trace = {
-            x: [],
-            y: [],
+            x: ['2026-09-30', '2026-10-01', '2026-10-02', '2026-10-05', '2026-10-06', '2026-10-07', '2026-10-08', '2026-10-12', '2026-10-13', '2026-10-14', '2026-10-15', '2026-10-16', '2026-10-19', '2026-10-20', '2026-10-21', '2026-10-22', '2026-10-23', '2026-10-27', '2026-10-28', '2026-10-29', '2026-10-30', '2026-11-02', '2026-11-03', '2026-11-04', '2026-11-05', '2026-11-06', '2026-11-09', '2026-11-10', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-16', '2026-11-17', '2026-11-18', '2026-11-19', '2026-11-20', '2026-11-23', '2026-11-24', '2026-11-25', '2026-11-26', '2026-11-27', '2026-11-30', '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24'],
+            y: [76.5, 84.1, 92.5, 97.1, 91.2, 92.8, 89.0, 88.9, 85.1, 85.3, 84.9, 84.7, 83.1, 82.7, 80.7, 79.5, 79.5, 79.2, 79.7, 77.5, 79.4, 80.6, 77.5, 76.0, 78.5, 75.2, 78.3, 80.4, 79.7, 79.0, 86.9, 85.6, 81.3, 82.3, 79.0, 72.7, 73.7, 79.0, 76.7, 76.5, 75.3, 80.0, 79.1, 78.7, 78.7, 77.6, 76.7, 77.0, 75.3, 78.0, 75.9, 74.5, 73.8, 75.4, 76.6, 75.2, 75.8, 75.9, 76.8, 76.6],
             type: 'scatter',
             mode: 'lines',
             fill: 'tozeroy',
