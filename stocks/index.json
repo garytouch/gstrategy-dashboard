@@ -1,11 +1,11 @@
 {
   "schema": "claude-quant.stock-pages-index.v1",
-  "generated_at": "2026-12-28T14:29:14.212586+00:00",
+  "generated_at": "2026-12-29T15:19:58.676863+00:00",
   "stocks": [
     {
       "symbol": "1232",
       "name": "大統益",
-      "name_en": "TTET Union Corporation",
+      "name_en": "1232",
       "market": "tw",
       "provisional": false,
       "url": "stocks/1232.html"
@@ -13,7 +13,7 @@
     {
       "symbol": "8415",
       "name": "大國鋼",
-      "name_en": "Brighton-Best International (Taiwan) Inc.",
+      "name_en": "8415",
       "market": "tw",
       "provisional": false,
       "url": "stocks/8415.html"
@@ -21,7 +21,7 @@
     {
       "symbol": "1216",
       "name": "統一",
-      "name_en": "Uni-President Enterprises Corp.",
+      "name_en": "1216",
       "market": "tw",
       "provisional": false,
       "url": "stocks/1216.html"
