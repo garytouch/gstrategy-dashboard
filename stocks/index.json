@@ -1,6 +1,6 @@
 {
   "schema": "claude-quant.stock-pages-index.v1",
-  "generated_at": "2026-12-31T14:37:31.992992+00:00",
+  "generated_at": "2027-01-01T06:55:40.294379+00:00",
   "stocks": [
     {
       "symbol": "1232",
@@ -113,14 +113,6 @@
       "market": "us",
       "provisional": false,
       "url": "stocks/UNP.html"
-    },
-    {
-      "symbol": "TQQQ",
-      "name": "ProShares UltraPro QQQ",
-      "name_en": "ProShares UltraPro QQQ",
-      "market": "etf",
-      "provisional": false,
-      "url": "stocks/TQQQ.html"
     },
     {
       "symbol": "0056.TW",
